@@ -1,0 +1,13 @@
+tezt.py
+book_recommend/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+*.db
+*.pkl
+*.index
+debug.log
+.streamlit/
